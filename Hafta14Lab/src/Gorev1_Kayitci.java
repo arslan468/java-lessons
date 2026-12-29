@@ -16,7 +16,7 @@ public class Gorev1_Kayitci {
     }
 
     public static void main(String[] args) {
-        // çıktı kısımı beklenen çıktıya uygun olması için yapay zekaya yazdırdım
+        // çıktı kısımı belenen çıktıya uygun olması için yapay zekaya yazdırdım
 
         System.out.println("=== Gorev 1: Singleton Kayitci ===");
         System.out.println("Yapici sayisi (baslangic) = " + Kayitci.getYapiciSayisi()); // 0: henüz kimse getir() demedi, nesne yok.
