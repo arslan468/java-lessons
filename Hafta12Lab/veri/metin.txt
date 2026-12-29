@@ -1,0 +1,7 @@
+Nesne yonelimli programlama nesneleri temel alir
+Sinif bir kalip nesne ise o kalibin ornegidir
+
+Kapsulleme veriyi disaridan korur
+Kalitim ortak davranisi ust sinifta toplar
+Cok bicimlilik ayni cagriyi farkli govdelere yonlendirir
+Dosya islemleri veriyi program disinda kalici kilar

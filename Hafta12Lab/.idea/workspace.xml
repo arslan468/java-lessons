@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="035b0753-db29-46ea-944c-949863baa9f7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Hafta10Lab/src/Gorev1_GuvenliHesap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Yayin_ornek_8Hafta/src/Rapor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Yayin_ornek_8Hafta/src/Yayin.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "arslan468"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/arslan468/Java_Lessons.git",
+    "accountId": "0c70f83f-f031-4020-9e71-e0439a8a268a"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1672534245435622" />
+      <entry key="MS500" value="1.8069941568960262" />
+      <entry key="S2" value="2.720077783566512" />
+      <entry key="S5" value="3.3277968570374736" />
+      <entry key="S10" value="3.6787792989490002" />
+      <entry key="S30" value="4.3049751815179444" />
+      <entry key="S60" value="5.376157136605266" />
+      <entry key="M2" value="7.874814339539455" />
+      <entry key="M5" value="11.883457844289673" />
+      <entry key="M10" value="14.100821120933121" />
+      <entry key="M15" value="14.98201432621115" />
+      <entry key="M30" value="15.945764884364573" />
+      <entry key="H1" value="16.46104721588798" />
+      <entry key="H2" value="16.72749653048701" />
+      <entry key="H4" value="16.862982788031182" />
+      <entry key="D1" value="16.977056734398104" />
+      <entry key="W1" value="16.99671975886136" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.2374350932394253E-9" />
+      <entry key="MS500" value="0.0165388186830207" />
+      <entry key="S2" value="0.360515428377723" />
+      <entry key="S5" value="0.7451194707705406" />
+      <entry key="S10" value="1.1002637326101963" />
+      <entry key="S30" value="1.6343664963712763" />
+      <entry key="S60" value="2.0947823529370546" />
+      <entry key="M2" value="2.830480555890388" />
+      <entry key="M5" value="3.83038505059583" />
+      <entry key="M10" value="4.346911309406648" />
+      <entry key="M15" value="4.547706973245417" />
+      <entry key="M30" value="4.7649236154342525" />
+      <entry key="H1" value="4.8801344868520555" />
+      <entry key="H2" value="4.939473104026808" />
+      <entry key="H4" value="4.969586449291383" />
+      <entry key="D1" value="4.994910092824204" />
+      <entry key="W1" value="4.9992723547944475" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.945549790933446" />
+      <entry key="MS500" value="1.4453957698421884" />
+      <entry key="S2" value="2.6698218978502686" />
+      <entry key="S5" value="3.7870442534331747" />
+      <entry key="S10" value="4.590588981180151" />
+      <entry key="S30" value="5.849895605479273" />
+      <entry key="S60" value="7.411960527241542" />
+      <entry key="M2" value="10.663272611326015" />
+      <entry key="M5" value="15.689862311671142" />
+      <entry key="M10" value="18.43384716468572" />
+      <entry key="M15" value="19.51996967456638" />
+      <entry key="M30" value="20.705544068391198" />
+      <entry key="H1" value="21.338538055253345" />
+      <entry key="H2" value="21.66562939061905" />
+      <entry key="H4" value="21.83189443826584" />
+      <entry key="D1" value="21.97185370491188" />
+      <entry key="W1" value="21.995975937183857" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NGx65Y4iTsxeqtlLgDiUrKpPDl" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Gorev1_MetinIstatistik.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Gorev3_CsvYukle.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/Users/mehmetalparslan/Desktop/Nesne Tabanlı Programlama/Java Notları/Hafta12Lab/src/Main.java&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="Hafta12Lab" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="Hafta12Lab" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="035b0753-db29-46ea-944c-949863baa9f7" name="Changes" comment="" />
+      <created>1796887031204</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796887031204</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>10</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
