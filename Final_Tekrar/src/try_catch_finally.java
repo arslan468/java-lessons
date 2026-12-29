@@ -16,19 +16,7 @@ public class try_catch_finally {
     }
 
 
-    public int sirali(double a,double b)
-    {
-        try {
-            int x = Integer.parseInt(a);
-            System.out.println("sayi: " + x);
-            System.out.println(x / b);
-        } catch (NumberFormatException e) {     // özel  İki hataya aynı cevabı vereceksen tek blok yeter: catch (ArithmeticException | NullPointerException e)
-            System.out.println("sayi degil");
-        } catch (RuntimeException e) {          // genel
-            System.out.println("baska hata");
-        }
-        System.out.println("bitti");
-    }
+
     void main ()
     {
         System.out.println("1. deneme başarılı : " + bol(10,5));
