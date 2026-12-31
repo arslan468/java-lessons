@@ -35,6 +35,8 @@ Bu depo, Nesne Tabanlı Programlama dersi boyunca yazdığım Java kodlarını b
 `Final_Tekrar` içindeki konular:
 
 - **Soyut sınıflar ve arayüzler:** [`abstract_class`](Final_Tekrar/src/abstract_class.java), [`abstract_ornekler`](Final_Tekrar/src/abstract_ornekler.java), [`Icecek`](Final_Tekrar/src/Icecek.java)
-- **Sıralama (`Comparable`, `Comparator`) ve lambda:** [`Kitap`](Final_Tekrar/src/Kitap.java), [`Icecek`](Final_Tekrar/src/Icecek.java)
+- **Sıralama (`Comparable`, `Comparator`) ve lambda:** [`Kitap`](Final_Tekrar/src/Kitap.java), [`Icecek`](Final_Tekrar/src/Icecek.java), [`comparator_delete`](Final_Tekrar/src/comparator_delete.java)
+- **Koleksiyonlar (`List`, `Set`, `Map`) ve jenerikler:** [`list_turleri`](Final_Tekrar/src/list_turleri.java), [`set_equals_hashCode`](Final_Tekrar/src/set_equals_hashCode.java), [`map_kullanimi`](Final_Tekrar/src/map_kullanimi.java)
 - **İstisna yönetimi:** [`try_catch_finally`](Final_Tekrar/src/try_catch_finally.java), [`try_with_resources`](Final_Tekrar/src/try_with_resources.java), [`throw_throws`](Final_Tekrar/src/throw_throws.java), [`throw_throws_ornekler`](Final_Tekrar/src/throw_throws_ornekler.java)
 - **Dosya işlemleri:** [`dosya_okuma`](Final_Tekrar/src/dosya_okuma.java), [`dosya_yazma`](Final_Tekrar/src/dosya_yazma.java), [`dosya_hatalari`](Final_Tekrar/src/dosya_hatalari.java)
+- **Tasarım desenleri (Singleton, Factory Method, Strategy):** [`singleton_desen`](Final_Tekrar/src/singleton_desen.java), [`factory_method`](Final_Tekrar/src/factory_method.java), [`strategy_solid_overloading`](Final_Tekrar/src/strategy_solid_overloading.java)
